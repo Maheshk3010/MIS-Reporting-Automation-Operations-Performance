@@ -1,0 +1,12 @@
+{
+  "branch_spelling_variants": 461,
+  "missing_branch": 25,
+  "zero_or_negative_value": 18,
+  "delivered_before_dispatched": 15,
+  "delivered_without_timestamp": 12,
+  "status_mixed_case": 230,
+  "exact_duplicate_rows": 60,
+  "orders_missing_in_billing": 40,
+  "billing_amount_mismatch": 55,
+  "billing_without_order": 20
+}

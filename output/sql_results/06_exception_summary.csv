@@ -1,0 +1,16 @@
+branch,exception_reason,rows_count
+(missing),missing_branch,25
+Pune,delivered_without_delivery_time,6
+Mumbai,delivered_before_dispatched,5
+Mumbai,non_positive_order_value,5
+Nashik,non_positive_order_value,5
+Pune,delivered_before_dispatched,4
+Pune,non_positive_order_value,4
+Mumbai,delivered_without_delivery_time,3
+Nashik,delivered_before_dispatched,3
+Aurangabad,delivered_before_dispatched,2
+Aurangabad,non_positive_order_value,2
+Nagpur,non_positive_order_value,2
+Nashik,delivered_without_delivery_time,2
+Aurangabad,delivered_without_delivery_time,1
+Nagpur,delivered_before_dispatched,1

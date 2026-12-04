@@ -1,0 +1,20 @@
+step,check,rows_affected
+Source,Ops export rows loaded,11588
+Source,Billing rows loaded,11058
+Clean,Exact duplicate rows removed,60
+Clean,Duplicate order_id removed (kept first),0
+Clean,Branch names standardised,461
+Clean,Status case standardised,230
+Clean,Rows in -> rows after de-duplication (11588 -> 11528),60
+Validate,missing_branch,25
+Validate,invalid_status,0
+Validate,non_positive_order_value,18
+Validate,delivered_before_dispatched,15
+Validate,delivered_without_delivery_time,12
+Validate,cancelled_but_dispatched,0
+Validate,order_date_outside_period,0
+Validate,Rows moved to exception list (excluded from KPIs),70
+Reconcile,Amount mismatch,72
+Reconcile,Invoice without order,20
+Reconcile,Matched,10966
+Reconcile,Missing in billing,40

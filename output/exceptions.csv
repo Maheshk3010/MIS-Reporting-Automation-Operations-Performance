@@ -1,0 +1,71 @@
+order_id,order_created_at,branch,channel,category,order_value_inr,status,dispatched_at,delivered_at,promised_tat_hrs,exception_reason,action_owner,suggested_action
+SS108465,2026-09-08 09:07:00,Mumbai,Mobile App,Home,3059.66,Delivered,2026-09-08 14:09:00,2026-09-08 11:09:00,48,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS101407,2026-07-13 18:35:00,,Website,Home,2317.47,Delivered,2026-07-14 01:39:00,2026-07-15 02:50:00,48,missing_branch,Operations data entry,Update the branch in the source system
+SS100425,2026-07-04 16:08:00,Pune,Mobile App,Grocery,1078.41,Delivered,2026-07-05 05:06:00,,48,delivered_without_delivery_time,Logistics team,Add the proof-of-delivery timestamp
+SS102964,2026-07-25 18:57:00,,Website,Fashion,2120.9,Delivered,2026-07-26 02:44:00,2026-07-28 19:59:00,72,missing_branch,Operations data entry,Update the branch in the source system
+SS104673,2026-08-09 16:07:00,Mumbai,Website,Electronics,0.0,Delivered,2026-08-09 19:09:00,2026-08-11 06:49:00,48,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS103471,2026-07-29 11:02:00,,Marketplace,Grocery,715.92,Delivered,2026-07-29 19:03:00,2026-07-30 14:29:00,72,missing_branch,Operations data entry,Update the branch in the source system
+SS105225,2026-08-13 19:50:00,Nashik,Website,Electronics,7392.02,Delivered,2026-08-13 22:47:00,,72,delivered_without_delivery_time,Logistics team,Add the proof-of-delivery timestamp
+SS108272,2026-09-07 14:59:00,Aurangabad,Marketplace,Fashion,-1253.19,Delivered,2026-09-07 18:05:00,2026-09-10 03:13:00,72,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS107701,2026-09-02 16:30:00,Pune,Website,Electronics,4950.46,Delivered,2026-09-03 00:56:00,,48,delivered_without_delivery_time,Logistics team,Add the proof-of-delivery timestamp
+SS107702,2026-09-02 17:37:00,Mumbai,Website,Electronics,6001.04,Delivered,2026-09-03 04:27:00,,48,delivered_without_delivery_time,Logistics team,Add the proof-of-delivery timestamp
+SS102848,2026-07-24 12:07:00,Aurangabad,Mobile App,Home,-4010.65,Cancelled,,,72,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS110211,2026-09-22 11:20:00,Nagpur,Website,Electronics,-6810.37,Delivered,2026-09-22 20:59:00,2026-09-24 20:59:00,72,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS101108,2026-07-10 16:11:00,Aurangabad,Website,Electronics,4939.05,Delivered,2026-07-11 01:04:00,2026-07-10 22:04:00,72,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS107325,2026-08-31 08:57:00,Nashik,Mobile App,Electronics,6356.01,Delivered,2026-08-31 11:02:00,2026-08-31 08:02:00,72,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS105973,2026-08-19 15:59:00,Pune,Marketplace,Home,1584.89,Delivered,2026-08-20 02:15:00,,48,delivered_without_delivery_time,Logistics team,Add the proof-of-delivery timestamp
+SS100882,2026-07-08 08:37:00,Mumbai,Mobile App,Fashion,723.41,Delivered,2026-07-08 19:23:00,2026-07-08 16:23:00,48,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS100109,2026-07-01 13:13:00,,Mobile App,Grocery,650.09,Delivered,2026-07-01 18:15:00,2026-07-02 20:07:00,48,missing_branch,Operations data entry,Update the branch in the source system
+SS106441,2026-08-23 15:54:00,Pune,Website,Fashion,-1533.22,Delivered,2026-08-24 05:45:00,2026-08-25 10:50:00,48,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS100966,2026-07-08 11:08:00,Mumbai,Mobile App,Grocery,819.72,Delivered,2026-07-08 15:33:00,,48,delivered_without_delivery_time,Logistics team,Add the proof-of-delivery timestamp
+SS105731,2026-08-17 20:22:00,Mumbai,Mobile App,Electronics,5767.24,Delivered,2026-08-18 00:22:00,2026-08-17 21:22:00,48,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS102904,2026-07-25 20:39:00,Nagpur,Marketplace,Books,526.49,Delivered,2026-07-26 01:39:00,2026-07-25 22:39:00,72,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS105539,2026-08-16 09:40:00,Nashik,Mobile App,Home,-3811.82,Delivered,2026-08-16 18:50:00,2026-08-18 19:42:00,72,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS105495,2026-08-15 19:00:00,Pune,Mobile App,Grocery,1093.83,Delivered,2026-08-16 08:50:00,,48,delivered_without_delivery_time,Logistics team,Add the proof-of-delivery timestamp
+SS107594,2026-09-02 09:57:00,Mumbai,Phone,Grocery,776.05,Delivered,2026-09-02 13:20:00,2026-09-02 10:20:00,48,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS107436,2026-09-01 18:28:00,,Phone,Electronics,8344.25,Delivered,2026-09-02 03:34:00,2026-09-03 08:09:00,48,missing_branch,Operations data entry,Update the branch in the source system
+SS102543,2026-07-22 17:25:00,,Website,Grocery,1166.08,Delivered,2026-07-23 06:26:00,2026-07-24 06:54:00,72,missing_branch,Operations data entry,Update the branch in the source system
+SS104443,2026-08-06 13:56:00,,Marketplace,Books,484.45,Delivered,2026-08-06 20:39:00,2026-08-08 15:00:00,72,missing_branch,Operations data entry,Update the branch in the source system
+SS106568,2026-08-24 19:09:00,Pune,Mobile App,Grocery,-444.52,Delivered,2026-08-25 03:47:00,2026-08-26 09:29:00,48,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS110869,2026-09-26 09:24:00,,Website,Home,1443.45,Delivered,2026-09-26 18:17:00,2026-09-28 03:08:00,48,missing_branch,Operations data entry,Update the branch in the source system
+SS104566,2026-08-07 15:21:00,Mumbai,Website,Fashion,0.0,Delivered,2026-08-08 04:58:00,2026-08-09 13:06:00,48,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS108780,2026-09-11 19:11:00,Nashik,Phone,Home,2316.09,Delivered,2026-09-12 06:12:00,2026-09-12 03:12:00,72,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS111420,2026-09-30 19:38:00,,Marketplace,Fashion,2315.06,Cancelled,,,72,missing_branch,Operations data entry,Update the branch in the source system
+SS105949,2026-08-19 17:42:00,,Mobile App,Grocery,359.96,Delivered,2026-08-20 00:44:00,2026-08-21 08:43:00,48,missing_branch,Operations data entry,Update the branch in the source system
+SS101367,2026-07-12 13:36:00,,Mobile App,Fashion,2384.63,Delivered,2026-07-12 20:47:00,2026-07-14 11:07:00,72,missing_branch,Operations data entry,Update the branch in the source system
+SS101451,2026-07-13 17:28:00,,Mobile App,Electronics,7263.83,Delivered,2026-07-13 22:48:00,2026-07-15 01:48:00,48,missing_branch,Operations data entry,Update the branch in the source system
+SS108262,2026-09-07 16:55:00,,Mobile App,Fashion,2085.67,Delivered,2026-09-08 05:49:00,2026-09-09 13:05:00,72,missing_branch,Operations data entry,Update the branch in the source system
+SS109725,2026-09-18 10:00:00,Mumbai,Mobile App,Electronics,-7292.1,Delivered,2026-09-18 17:58:00,2026-09-19 20:51:00,48,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS103893,2026-08-02 16:20:00,Pune,Website,Fashion,451.58,Delivered,2026-08-03 03:12:00,2026-08-03 00:12:00,48,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS102779,2026-07-24 14:00:00,,Mobile App,Home,1096.05,Delivered,2026-07-24 21:32:00,2026-07-27 16:11:00,72,missing_branch,Operations data entry,Update the branch in the source system
+SS106682,2026-08-25 11:48:00,,Website,Home,1203.9,Delivered,2026-08-25 23:33:00,2026-08-28 16:09:00,72,missing_branch,Operations data entry,Update the branch in the source system
+SS108110,2026-09-05 11:17:00,,Website,Fashion,2114.47,Delivered,2026-09-05 17:38:00,2026-09-07 15:08:00,48,missing_branch,Operations data entry,Update the branch in the source system
+SS103478,2026-07-29 08:12:00,Nashik,Website,Grocery,724.49,Delivered,2026-07-29 13:49:00,2026-07-29 10:49:00,72,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS101290,2026-07-11 12:03:00,Pune,Phone,Grocery,1319.1,Delivered,2026-07-11 21:12:00,2026-07-11 18:12:00,48,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS108694,2026-09-10 13:28:00,,Mobile App,Home,1818.51,Cancelled,,,48,missing_branch,Operations data entry,Update the branch in the source system
+SS100608,2026-07-06 11:59:00,Pune,Marketplace,Books,386.94,Delivered,2026-07-06 16:05:00,,48,delivered_without_delivery_time,Logistics team,Add the proof-of-delivery timestamp
+SS102436,2026-07-21 15:00:00,Nashik,Website,Books,-288.9,Delivered,2026-07-21 22:45:00,2026-07-23 20:41:00,72,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS106206,2026-08-21 17:54:00,Nashik,Marketplace,Fashion,1861.3,Delivered,2026-08-22 01:49:00,,72,delivered_without_delivery_time,Logistics team,Add the proof-of-delivery timestamp
+SS100371,2026-07-03 11:02:00,Nashik,Marketplace,Books,-461.66,Delivered,2026-07-03 13:32:00,2026-07-06 01:49:00,72,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS107573,2026-09-01 15:06:00,Pune,Website,Electronics,-1669.32,Delivered,2026-09-02 01:42:00,2026-09-03 01:06:00,48,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS101086,2026-07-09 19:44:00,,Mobile App,Electronics,7306.69,Delivered,2026-07-10 06:46:00,2026-07-11 02:55:00,48,missing_branch,Operations data entry,Update the branch in the source system
+SS108627,2026-09-10 17:26:00,Nashik,Mobile App,Electronics,-6728.12,Delivered,2026-09-11 04:40:00,2026-09-12 07:18:00,72,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS108497,2026-09-09 10:38:00,,Marketplace,Home,1792.91,Delivered,2026-09-10 00:29:00,2026-09-10 14:39:00,48,missing_branch,Operations data entry,Update the branch in the source system
+SS103952,2026-08-02 16:36:00,Aurangabad,Marketplace,Home,1193.65,Delivered,2026-08-02 19:04:00,,72,delivered_without_delivery_time,Logistics team,Add the proof-of-delivery timestamp
+SS103238,2026-07-28 17:29:00,Mumbai,Mobile App,Fashion,-1402.11,Delivered,2026-07-29 05:32:00,2026-07-30 08:56:00,48,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS105745,2026-08-18 20:39:00,Nagpur,Mobile App,Home,0.0,Delivered,2026-08-19 00:33:00,2026-08-21 08:51:00,72,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS100856,2026-07-07 16:34:00,Mumbai,Mobile App,Home,0.0,Delivered,2026-07-08 01:50:00,2026-07-09 04:53:00,48,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS100588,2026-07-05 11:05:00,,Website,Grocery,1021.08,Delivered,2026-07-05 18:55:00,2026-07-06 15:05:00,48,missing_branch,Operations data entry,Update the branch in the source system
+SS109207,2026-09-14 15:56:00,,Marketplace,Home,3701.4,Delivered,2026-09-15 03:37:00,2026-09-16 03:56:00,72,missing_branch,Operations data entry,Update the branch in the source system
+SS106100,2026-08-20 15:34:00,Pune,Mobile App,Home,3339.73,Delivered,2026-08-20 19:14:00,2026-08-20 16:14:00,48,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS111310,2026-09-29 08:58:00,Mumbai,Mobile App,Fashion,1380.97,Delivered,2026-09-29 18:17:00,2026-09-29 15:17:00,48,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS102680,2026-07-23 17:08:00,Pune,Mobile App,Electronics,-6158.17,Delivered,2026-07-23 19:10:00,2026-07-25 06:01:00,48,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS101482,2026-07-13 13:12:00,Nashik,Mobile App,Electronics,-6731.97,Delivered,2026-07-13 17:21:00,2026-07-16 06:23:00,72,non_positive_order_value,Operations / Finance,Confirm the order value; correct it at source
+SS101971,2026-07-17 09:26:00,,Marketplace,Home,4648.39,Delivered,2026-07-17 15:43:00,2026-07-18 16:29:00,48,missing_branch,Operations data entry,Update the branch in the source system
+SS100667,2026-07-06 19:08:00,Pune,Mobile App,Fashion,264.78,Delivered,2026-07-07 00:17:00,2026-07-06 21:17:00,48,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS100010,2026-07-01 11:02:00,,Mobile App,Fashion,1414.39,Delivered,2026-07-01 15:02:00,2026-07-03 21:41:00,72,missing_branch,Operations data entry,Update the branch in the source system
+SS105645,2026-08-17 19:38:00,Pune,Marketplace,Books,505.8,Delivered,2026-08-18 01:41:00,,48,delivered_without_delivery_time,Logistics team,Add the proof-of-delivery timestamp
+SS105597,2026-08-16 20:54:00,Aurangabad,Mobile App,Home,3222.34,Delivered,2026-08-17 05:48:00,2026-08-17 02:48:00,72,delivered_before_dispatched,Logistics team,Fix the dispatch or delivery timestamp
+SS102512,2026-07-21 09:26:00,Mumbai,Mobile App,Books,588.53,Delivered,2026-07-21 19:48:00,,48,delivered_without_delivery_time,Logistics team,Add the proof-of-delivery timestamp
+SS110353,2026-09-23 19:41:00,,Marketplace,Electronics,9721.34,Cancelled,,,48,missing_branch,Operations data entry,Update the branch in the source system
+SS102559,2026-07-22 11:27:00,,Website,Home,2813.3,Delivered,2026-07-23 00:39:00,2026-07-25 14:19:00,72,missing_branch,Operations data entry,Update the branch in the source system

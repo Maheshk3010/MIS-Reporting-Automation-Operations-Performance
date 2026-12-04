@@ -1,0 +1,12 @@
+Q3 2026: 11,458 valid orders, net revenue ₹2.61 crore, on-time delivery 85.2%, cancellation rate 3.9%.
+2026-09 vs 2026-08: orders +11.3%, on-time delivery -7.7 pts, average TAT +2.9 h.
+SLA missed in all months by: Mumbai, Nagpur. Largest gap: Nagpur in 2026-09 (58.8% vs target 88%).
+SLA met in every month by: Aurangabad, Nashik, Pune.
+Most late deliveries: Mumbai (776 orders, median 4.1 h late). Longest delays: Nagpur, with 22 orders more than 24 h late.
+2026-09 revenue: ₹87.99 lakh vs target ₹1.09 crore. Gap drivers: orders in transit at month end (₹7.47 lakh, earned next month), returns (₹5.69 lakh), lower average order value (₹4.75 lakh) and cancellations (₹4.24 lakh).
+Billing: 40 shipped orders not invoiced (₹1.30 lakh); 72 amount mismatches; 20 invoices with no order.
+Data quality: 70 rows (0.6%) excluded; top issue 'missing_branch'.
+Recommended actions:
+- Review last-mile capacity in Mumbai and Nagpur before the festive peak.
+- Finance to raise invoices for the un-billed orders and investigate amount mismatches.
+- Ops data-entry teams to clear the exception list at source before next month's run.

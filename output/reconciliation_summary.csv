@@ -1,0 +1,5 @@
+recon_status,records,ops_value_inr,billed_value_inr,difference_inr
+Amount mismatch,72,127691.37,213826.7,-86135.33000000002
+Invoice without order,20,0.0,49952.31,-49952.31
+Matched,10966,28224952.67,28224952.67,0.0
+Missing in billing,40,129750.13,0.0,129750.13
